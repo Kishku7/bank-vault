@@ -7,7 +7,6 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -34,7 +33,11 @@ public final class ModBlocks {
     private static Block.Properties props(String name) {
         return Block.Properties.of()
                 .mapColor(MapColor.METAL)
-                .sound(SoundType.METAL)
+                /* [[[cog
+                import compat_core
+                compat_core.emit_block_sound(cog, ver)
+                ]]] */
+                /* [[[end]]] */
                 .strength(50.0F, 1200.0F)
                 .requiresCorrectToolForDrops()
                 /* [[[cog
