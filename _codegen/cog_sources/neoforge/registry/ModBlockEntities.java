@@ -11,7 +11,7 @@ import java.util.Set;
 public final class ModBlockEntities {
 
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITY_TYPES =
-            DeferredRegister.create(BuiltInRegistries.BLOCK_ENTITY_TYPE, BankVault.MOD_ID);
+            DeferredRegister.create(BuiltInRegistries.BLOCK_ENTITY_TYPE.key(), BankVault.MOD_ID);
 
     public static BlockEntityType<BankVaultBlockEntity> BANK_VAULT;
 

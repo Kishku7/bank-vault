@@ -10,7 +10,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class ModCreativeTab {
 
     public static final DeferredRegister<CreativeModeTab> TABS =
-            DeferredRegister.create(BuiltInRegistries.CREATIVE_MODE_TAB, BankVault.MOD_ID);
+            DeferredRegister.create(BuiltInRegistries.CREATIVE_MODE_TAB.key(), BankVault.MOD_ID);
 
     static {
         /* [[[cog

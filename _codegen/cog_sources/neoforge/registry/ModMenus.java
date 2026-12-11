@@ -10,7 +10,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class ModMenus {
 
     public static final DeferredRegister<MenuType<?>> MENUS =
-            DeferredRegister.create(BuiltInRegistries.MENU, BankVault.MOD_ID);
+            DeferredRegister.create(BuiltInRegistries.MENU.key(), BankVault.MOD_ID);
 
     public static MenuType<BankVaultMenu> BANK_VAULT;
 

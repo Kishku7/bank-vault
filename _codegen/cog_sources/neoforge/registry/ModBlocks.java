@@ -14,7 +14,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class ModBlocks {
 
     public static final DeferredRegister<Block> BLOCKS =
-            DeferredRegister.create(BuiltInRegistries.BLOCK, BankVault.MOD_ID);
+            DeferredRegister.create(BuiltInRegistries.BLOCK.key(), BankVault.MOD_ID);
 
     /** The single vault block -- place nine in a 3x3 to form a vault. Populated at registration
      *  so common code keeps its plain-field access pattern. */

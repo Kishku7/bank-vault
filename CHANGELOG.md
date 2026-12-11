@@ -4,6 +4,12 @@ All notable changes to Bank Vault are documented here. This project follows
 [Keep a Changelog](https://keepachangelog.com/).
 Versioning policy is universal across all Kishku7 mods and is deliberately NOT restated here.
 
+## [1.7.1] - 2026-12-11
+
+For the Minecraft 26.4 NeoForge build only. Every other build is unchanged.
+
+- Changed: rebuilt and tested against NeoForge 26.4.0.19-beta (was 26.4.0.0-beta). There is no change in behaviour, and the jar still loads on every NeoForge 26.4 build.
+
 ## [1.7.0] - 2026-12-08 (26.4 cells)
 
 ### Added

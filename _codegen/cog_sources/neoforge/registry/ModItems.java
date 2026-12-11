@@ -12,7 +12,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class ModItems {
 
     public static final DeferredRegister<Item> ITEMS =
-            DeferredRegister.create(BuiltInRegistries.ITEM, BankVault.MOD_ID);
+            DeferredRegister.create(BuiltInRegistries.ITEM.key(), BankVault.MOD_ID);
 
     static {
         ITEMS.register("bank_vault", () -> {

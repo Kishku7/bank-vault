@@ -16,7 +16,7 @@ $matrix = [ordered]@{
   # not propagated to the anonymous subclass HolderSet.emptyNamed returns), before any mod source is
   # compiled. MDG 2.0.147 builds it clean -- bumped in NeoForge/26/gradle.properties.
   "26.3" = @{neo = "26.3.0.6-beta";   pf = 97; range = "[26.3,26.4)"; neoRange = "[26.3.0-alpha,)"; mc = "26.3" }
-  "26.4" = @{neo = "26.4.0.0-beta";   pf = 104; range = "[26.4,26.5)"; neoRange = "[26.4.0-alpha,)"; mc = "26.4" }
+  "26.4" = @{neo = "26.4.0.19-beta";   pf = 104; range = "[26.4,26.5)"; neoRange = "[26.4.0-alpha,)"; mc = "26.4" }
 }
 
 $targets = if ($Only -and $Only.Count -gt 0) { $Only } else { $pre26 + @($matrix.Keys) }
