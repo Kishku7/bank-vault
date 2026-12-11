@@ -4,6 +4,6 @@
   "jar_prefix": "bank-vault",
   "fabric_api_dep": "P7dR8mSH",
   "env": "client_and_server",
-  "quilt_via_fabric_pre26": true,
+  "quilt_via_fabric_pre26": false,
   "forge_jar_also_neoforge_below_mc": "1.20.2"
 }
